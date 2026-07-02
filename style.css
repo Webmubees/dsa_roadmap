@@ -1,0 +1,485 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:#f4f7fb;
+    color:#222;
+    transition:.3s;
+
+}
+
+.container{
+
+    width:min(1100px,95%);
+    margin:auto;
+    padding:30px;
+
+}
+
+
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+
+    color:white;
+
+    margin-bottom:25px;
+
+}
+
+header p{
+
+    opacity:.85;
+
+    margin-top:5px;
+
+}
+
+header button{
+
+    border:none;
+
+    background:white;
+
+    color:#2563eb;
+
+    padding:12px 18px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+header button:hover{
+
+    transform:translateY(-2px);
+
+}
+
+
+
+/* ===========================
+   DASHBOARD
+=========================== */
+
+.dashboard{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:20px;
+
+    margin-bottom:25px;
+
+}
+
+.progress-card,
+.stat{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+
+}
+
+.progress-card h2{
+
+    margin-bottom:15px;
+
+}
+
+.progress-bar{
+
+    width:100%;
+
+    height:14px;
+
+    background:#ddd;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+}
+
+#overallProgress{
+
+    width:0%;
+
+    height:100%;
+
+    background:linear-gradient(90deg,#16a34a,#22c55e);
+
+    transition:.4s;
+
+}
+
+#overallText{
+
+    margin-top:12px;
+
+    font-weight:bold;
+
+}
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:1fr;
+
+    gap:15px;
+
+}
+
+.stat{
+
+    text-align:center;
+
+}
+
+.stat h2{
+
+    font-size:30px;
+
+    color:#2563eb;
+
+}
+
+
+
+/* ===========================
+   SEARCH
+=========================== */
+
+#search{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    margin-bottom:25px;
+
+    outline:none;
+
+    font-size:16px;
+
+    box-shadow:0 4px 10px rgba(0,0,0,.08);
+
+}
+
+
+
+/* ===========================
+   BADGES
+=========================== */
+
+.badges{
+
+    display:flex;
+
+    gap:15px;
+
+    justify-content:center;
+
+    margin-bottom:30px;
+
+}
+
+.badge{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    background:#ddd;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:28px;
+
+    transition:.3s;
+
+}
+
+.badge.active{
+
+    background:#16a34a;
+
+    color:white;
+
+    transform:scale(1.1);
+
+}
+
+
+
+/* ===========================
+   CATEGORY CARD
+=========================== */
+
+.card{
+
+    background:white;
+
+    border-radius:15px;
+
+    margin-bottom:20px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+
+    overflow:hidden;
+
+}
+
+.card-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px;
+
+    cursor:pointer;
+
+}
+
+.card-header:hover{
+
+    background:#f7f7f7;
+
+}
+
+.left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.arrow{
+
+    font-size:18px;
+
+}
+
+.title{
+
+    font-size:18px;
+
+    font-weight:bold;
+
+}
+
+.right{
+
+    font-weight:bold;
+
+    color:#555;
+
+}
+
+
+
+/* ===========================
+   MINI PROGRESS
+=========================== */
+
+.mini-progress{
+
+    height:8px;
+
+    background:#e5e7eb;
+
+    margin:0 20px;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+.mini-fill{
+
+    width:0%;
+
+    height:100%;
+
+    background:#22c55e;
+
+    transition:.4s;
+
+}
+
+
+
+/* ===========================
+   TOPICS
+=========================== */
+
+.card-body{
+
+    display:none;
+
+    padding:20px;
+
+}
+
+.topic{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    padding:10px 0;
+
+}
+
+.topic input{
+
+    transform:scale(1.2);
+
+    cursor:pointer;
+
+}
+
+.completed{
+
+    color:#16a34a;
+
+    text-decoration:line-through;
+
+    font-weight:bold;
+
+}
+
+
+
+/* ===========================
+   DARK MODE
+=========================== */
+
+.dark{
+
+    background:#111827;
+
+    color:white;
+
+}
+
+.dark .progress-card,
+.dark .stat,
+.dark .card{
+
+    background:#1f2937;
+
+}
+
+.dark #search{
+
+    background:#1f2937;
+
+    color:white;
+
+}
+
+.dark .card-header:hover{
+
+    background:#374151;
+
+}
+
+.dark .right{
+
+    color:#ddd;
+
+}
+
+.dark .progress-bar{
+
+    background:#374151;
+
+}
+
+
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.dashboard{
+
+    grid-template-columns:1fr;
+
+}
+
+header{
+
+    flex-direction:column;
+
+    gap:20px;
+
+    text-align:center;
+
+}
+
+.badges{
+
+    flex-wrap:wrap;
+
+}
+
+}
